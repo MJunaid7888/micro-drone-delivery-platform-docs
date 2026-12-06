@@ -1,0 +1,26 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# User/device data and media
+customer-data/
+recipient-data/
+telemetry-dumps/
+private-media/
+*.gpslog
+
+# Local tooling
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
+coverage/

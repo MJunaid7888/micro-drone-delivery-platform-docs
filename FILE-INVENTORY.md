@@ -1,0 +1,55 @@
+# File Inventory
+
+Total Markdown documents: 51
+
+- `.agents/rules/01-safety-and-scope.md`
+- `.agents/rules/02-source-truth.md`
+- `.agents/workflows/bootstrap.md`
+- `AGENTS.md`
+- `AIRSPACE-AND-REGULATORY-CHECKLIST.md`
+- `API-CONTRACTS.md`
+- `ARCHITECTURE.md`
+- `BOOTSTRAP.md`
+- `BUILD-WORKFLOW.md`
+- `CHANGELOG.md`
+- `CONTRACTS.md`
+- `DATA-DICTIONARY.md`
+- `DEPLOYMENT-AND-OPS.md`
+- `DOMAIN-MODEL.md`
+- `FILE-INVENTORY.md`
+- `INCIDENT-RESPONSE.md`
+- `MAINTENANCE.md`
+- `MASTER-PRD.md`
+- `MASTER-TRD.md`
+- `MISSION-AND-STATE-MACHINES.md`
+- `PAYLOAD-DELIVERY-SPEC.md`
+- `PRDs/M01-discovery-compliance-and-product-baseline.md`
+- `PRDs/M02-aircraft-adapter-simulation-and-telemetry.md`
+- `PRDs/M03-camera-sensors-ai-area-identification-and-recipient-verification.md`
+- `PRDs/M04-secure-cargo-compartment-and-custody.md`
+- `PRDs/M05-mission-planning-geofencing-and-operator-control.md`
+- `PRDs/M06-delivery-orders-recipient-and-handover-workflow.md`
+- `PRDs/M07-operations-dashboard-alerts-and-evidence.md`
+- `PRDs/M08-safety-security-and-controlled-validation.md`
+- `PRDs/M09-controlled-pilot-and-production-operations.md`
+- `PRIVACY-DATA-GOVERNANCE.md`
+- `PRODUCT-SCOPE-AND-ASSUMPTIONS.md`
+- `README.md`
+- `RECIPIENT-FACE-VERIFICATION-SPEC.md`
+- `REFERENCES.md`
+- `REQUIREMENTS-TRACEABILITY.md`
+- `SAFETY-CASE.md`
+- `SECURITY-THREAT-MODEL.md`
+- `SENSOR-AND-PERCEPTION-SPEC.md`
+- `TEST-AND-VALIDATION.md`
+- `TR/M01-discovery-compliance-and-product-baseline.md`
+- `TR/M02-aircraft-adapter-simulation-and-telemetry.md`
+- `TR/M03-camera-sensors-ai-area-identification-and-recipient-verification.md`
+- `TR/M04-secure-cargo-compartment-and-custody.md`
+- `TR/M05-mission-planning-geofencing-and-operator-control.md`
+- `TR/M06-delivery-orders-recipient-and-handover-workflow.md`
+- `TR/M07-operations-dashboard-alerts-and-evidence.md`
+- `TR/M08-safety-security-and-controlled-validation.md`
+- `TR/M09-controlled-pilot-and-production-operations.md`
+- `UX-UI-SPEC.md`
+- `VIDEO-SOURCE-ANALYSIS.md`
